@@ -1,12 +1,19 @@
 // Paste Firebase config here
+// Firebase config
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "YOUR_FIREBASE_API_KEY",
-  authDomain: "YOUR_FIREBASE_PROJECT.firebaseapp.com",
-  projectId: "YOUR_FIREBASE_PROJECT",
-  storageBucket: "YOUR_FIREBASE_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyCmsT5fT-JeqfIxZ8y-yOQo44Wrzguxs8c",
+  authDomain: "academy-results-6ae24.firebaseapp.com",
+  projectId: "academy-results-6ae24",
+  storageBucket: "academy-results-6ae24.firebasestorage.app",
+  messagingSenderId: "557175338692",
+  appId: "1:557175338692:web:c517965e0d968b837b3b91",
+  measurementId: "G-D8W3W6LV51"
 };
+firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+
+
 
 // Admin: Add Result
 function addResult(){
